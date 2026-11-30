@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="SEO tools mission artwork">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10130c"/><stop offset="0.5" stop-color="#070a07"/><stop offset="1" stop-color="#1a170e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="62%" cy="46%" r="55%">
+      <stop offset="0" stop-color="#eba94b" stop-opacity="0.32"/><stop offset="1" stop-color="#eba94b" stop-opacity="0"/>
+    </radialGradient>
+    
+    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M 38 0 L 0 0 0 38" fill="none" stroke="#eba94b" stroke-opacity="0.055" stroke-width="1" />
+    </pattern>
+    
+  <g fill="none" stroke="#eba94b" stroke-opacity="0.55" stroke-width="2">
+    <path d="M28 28 h34 M28 28 v34" />
+    <path d="M1172 28 h-34 M1172 28 v34" />
+    <path d="M28 722 h34 M28 722 v-34" />
+    <path d="M1172 722 h-34 M1172 722 v-34" />
+  </g>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+  <ellipse cx="720" cy="360" rx="430" ry="300" fill="url(#glow)"/>
+  <g transform="translate(720 368)" fill="none" stroke="#eba94b">
+    <circle r="232" stroke-opacity="0.25"/>
+    <circle r="160" stroke-opacity="0.4" stroke-dasharray="2 10"/>
+    <circle r="88" stroke-opacity="0.55"/>
+    <path d="M-232 0h464M0-232v464" stroke-opacity="0.18"/>
+    <path d="M720 368 900 190" stroke-opacity="0"/>
+    <g fill="#eba94b" stroke="none" opacity="0.9">
+      <circle cx="-140" cy="-96" r="5"/><circle cx="96" cy="-150" r="4"/><circle cx="168" cy="64" r="6"/><circle cx="-64" cy="150" r="4"/>
+    </g>
+    <circle r="26" fill="#eba94b" fill-opacity="0.16" stroke-opacity="0.8"/>
+    <circle r="7" fill="#eba94b" stroke="none"/>
+  </g>
+  <!-- magnifier -->
+  <g transform="translate(880 340)" fill="none" stroke="#c9f24b" stroke-width="6">
+    <circle cx="0" cy="0" r="104" stroke-opacity="0.9"/>
+    <path d="M74 74 152 152" stroke-width="18" stroke-linecap="square" stroke-opacity="0.85"/>
+    <path d="M-56-8 0-68 56-8M-46 26h92M-30 48h60" stroke-width="4" stroke-opacity="0.65" stroke-linecap="square"/>
+  </g>
+  <!-- audit panel -->
+  <g transform="translate(92 160)">
+    <rect width="360" height="300" fill="#0a0f09" stroke="#3b4227"/>
+    <rect width="360" height="34" fill="#171b0f"/>
+    <circle cx="18" cy="17" r="4" fill="#eba94b"/><circle cx="32" cy="17" r="4" fill="#5d6c48"/>
+    <g font-family="monospace" font-size="12" fill="#8a9a6d" letter-spacing="2"><text x="52" y="22">AUDIT REPORT</text></g>
+    <g font-family="monospace" font-size="13" fill="#a9b78d">
+      <text x="24" y="78">TITLE LENGTH</text><text x="336" y="78" text-anchor="end" fill="#c9f24b">PASS</text>
+      <text x="24" y="118">META DESCRIPTION</text><text x="336" y="118" text-anchor="end" fill="#c9f24b">PASS</text>
+      <text x="24" y="158">HEADING ORDER</text><text x="336" y="158" text-anchor="end" fill="#eba94b">WARN</text>
+      <text x="24" y="198">IMAGE ALT TEXT</text><text x="336" y="198" text-anchor="end" fill="#c1503a">FAIL</text>
+      <text x="24" y="238">CANONICAL TAG</text><text x="336" y="238" text-anchor="end" fill="#c9f24b">PASS</text>
+    </g>
+    <g stroke="#2b3320"><path d="M24 90h312M24 130h312M24 170h312M24 210h312"/></g>
+    <rect x="24" y="258" width="150" height="18" fill="none" stroke="#5d6c48"/>
+    <rect x="24" y="258" width="96" height="18" fill="#eba94b" opacity="0.35"/>
+  </g>
+  <g font-family="monospace" font-size="15" letter-spacing="4" fill="#eba94b" opacity="0.85">
+    <text x="56" y="62">SEO // 03</text>
+    <text x="1144" y="700" text-anchor="end">SEARCH VISIBILITY</text>
+  </g>
+  <rect x="56" y="660" width="174" height="3" fill="#eba94b"/>
+</svg>

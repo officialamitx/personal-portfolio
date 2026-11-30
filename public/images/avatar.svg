@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-label="Tactical operator avatar illustration">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="72%">
+      <stop offset="0" stop-color="#25301f"/>
+      <stop offset="0.55" stop-color="#10160f"/>
+      <stop offset="1" stop-color="#070a07"/>
+    </radialGradient>
+    <linearGradient id="helm" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#46543a"/>
+      <stop offset="0.5" stop-color="#2b3626"/>
+      <stop offset="1" stop-color="#161d14"/>
+    </linearGradient>
+    <linearGradient id="vest" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#333f2b"/>
+      <stop offset="1" stop-color="#131a11"/>
+    </linearGradient>
+    <linearGradient id="vis" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0b110c"/>
+      <stop offset="0.5" stop-color="#37472f"/>
+      <stop offset="1" stop-color="#0a0f0a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#c9f24b" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#c9f24b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#c9f24b" stroke-opacity="0.07"/>
+    </pattern>
+    <clipPath id="frame"><rect x="16" y="16" width="608" height="608"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="640" height="640" fill="url(#bg)"/>
+    <rect width="640" height="640" fill="url(#g)"/>
+    <circle cx="320" cy="300" r="230" fill="url(#glow)"/>
+    <g opacity="0.4" stroke="#c9f24b" stroke-width="1" fill="none">
+      <circle cx="320" cy="300" r="196" stroke-dasharray="4 12"/>
+      <circle cx="320" cy="300" r="250" stroke-opacity="0.35"/>
+      <path d="M320 44v34M320 522v34M64 300h34M542 300h34"/>
+    </g>
+    <ellipse cx="320" cy="596" rx="205" ry="44" fill="#050805" opacity="0.85"/>
+
+    <!-- shoulders / vest -->
+    <path d="M168 640c6-108 40-166 92-190l60-26 60 26c52 24 86 82 92 190Z" fill="url(#vest)"/>
+    <path d="M212 640c4-84 28-134 70-156l38-18 38 18c42 22 66 72 70 156Z" fill="#1d2619"/>
+    <path d="M320 462v178" stroke="#0b0f0a" stroke-width="3" opacity="0.8"/>
+    <g stroke="#5d6c48" stroke-opacity="0.5" fill="#2c3725">
+      <rect x="232" y="520" width="58" height="74" rx="6"/>
+      <rect x="350" y="520" width="58" height="74" rx="6"/>
+      <rect x="238" y="598" width="52" height="30" rx="4"/>
+      <rect x="352" y="598" width="52" height="30" rx="4"/>
+    </g>
+    <g fill="none" stroke="#0a0e09" stroke-width="7" opacity="0.7">
+      <path d="M236 494 320 530l84-36"/>
+    </g>
+
+    <!-- neck -->
+    <path d="M284 424h72v58c0 18-72 18-72 0Z" fill="#1b2417"/>
+
+    <!-- head / balaclava -->
+    <path d="M254 318c0-58 28-94 66-94s66 36 66 94v54c0 46-28 72-66 72s-66-26-66-72Z" fill="#242e1e"/>
+    <!-- helmet shell -->
+    <path d="M238 330c0-80 34-126 82-126s82 46 82 126v20c-16-30-44-44-82-44s-66 14-82 44Z" fill="url(#helm)"/>
+    <path d="M238 330h164" stroke="#0b0f0a" stroke-width="9" opacity="0.8"/>
+    <!-- helmet rails -->
+    <g fill="#39462e" stroke="#131a10" stroke-width="3">
+      <rect x="222" y="306" width="22" height="44" rx="7"/>
+      <rect x="396" y="306" width="22" height="44" rx="7"/>
+    </g>
+    <!-- goggles -->
+    <path d="M258 356h124l-6 44c-18 16-94 16-112 0Z" fill="#0a0f0a" opacity="0.9"/>
+    <path d="M264 362h112l-5 32c-16 11-86 11-102 0Z" fill="url(#vis)"/>
+    <path d="M270 368h48l-4 16h-42Z" fill="#c9f24b" opacity="0.18"/>
+    <g fill="none" stroke="#0b0f0a" stroke-width="4" opacity="0.6">
+      <path d="M250 352h140"/>
+    </g>
+    <!-- nvg mount -->
+    <g>
+      <rect x="300" y="204" width="40" height="30" rx="5" fill="#2b3626" stroke="#0e130c" stroke-width="3"/>
+      <circle cx="320" cy="216" r="8" fill="#c9f24b" opacity="0.75"/>
+      <circle cx="320" cy="216" r="16" fill="#c9f24b" opacity="0.16"/>
+    </g>
+    <!-- mask / jaw -->
+    <path d="M276 408h88l-6 40c-14 12-62 12-76 0Z" fill="#1a2316"/>
+    <g stroke="#39462e" stroke-width="2" fill="none" opacity="0.8">
+      <path d="M288 416h64M290 428h60"/>
+    </g>
+    <!-- antenna -->
+    <path d="M414 330c26 4 34-24 30-62" fill="none" stroke="#5d6c48" stroke-width="4"/>
+    <circle cx="443" cy="262" r="4" fill="#c9f24b"/>
+    <!-- rim light -->
+    <path d="M238 330c0-80 34-126 82-126 30 0 55 22 69 60-14-20-36-30-64-30-46 0-77 40-87 96Z" fill="#c9f24b" opacity="0.14"/>
+    <path d="M168 640c6-108 40-166 92-190" fill="none" stroke="#c9f24b" stroke-opacity="0.25" stroke-width="3"/>
+  </g>
+  <rect x="16" y="16" width="608" height="608" fill="none" stroke="#c9f24b" stroke-opacity="0.35"/>
+  <g fill="none" stroke="#c9f24b" stroke-opacity="0.7" stroke-width="2">
+    <path d="M16 80V16h64M560 16h64v64M624 560v64h-64M80 624H16v-64"/>
+  </g>
+  <g font-family="monospace" font-size="13" fill="#c9f24b" letter-spacing="3">
+    <text x="32" y="612">ID // AMIT-01</text>
+    <text x="608" y="52" text-anchor="end">OPERATOR</text>
+  </g>
+</svg>

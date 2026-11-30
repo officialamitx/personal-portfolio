@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      // The lobby art and rider model are only used on the home route.
+      if (window.location.pathname === '/') {
+        const preload = (href, as, type) => {
+          const link = document.createElement('link')
+          link.rel = 'preload'
+          link.href = href
+          link.as = as
+          if (type) link.type = type
+          if (as === 'fetch') link.crossOrigin = 'anonymous'
+          document.head.appendChild(link)
+        }
+        preload('/images/lobby/lobby-bg.webp', 'image', 'image/webp')
+        preload('/models/platinum-soulmeister.glb', 'fetch')
+      }
+    </script>
+    <meta name="theme-color" content="#050705" />
+    <meta
+      name="description"
+      content="AMIT — Full Stack Web Developer. A cinematic, PUBG-inspired interactive portfolio: player profile, skills inventory, missions and achievements."
+    />
+    <meta property="og:title" content="AMIT — Full Stack Web Developer" />
+    <meta
+      property="og:description"
+      content="Drop into the lobby. Explore the player profile, technical inventory, missions and communication center."
+    />
+    <meta property="og:type" content="website" />
+    <title>AMIT — Full Stack Web Developer</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

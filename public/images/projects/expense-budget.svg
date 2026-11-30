@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Expense and budget management system artwork">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1210"/><stop offset="0.55" stop-color="#070a08"/><stop offset="1" stop-color="#131b0f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="45%" cy="45%" r="58%">
+      <stop offset="0" stop-color="#c9f24b" stop-opacity="0.26"/><stop offset="1" stop-color="#c9f24b" stop-opacity="0"/>
+    </radialGradient>
+    
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#c9f24b" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+    
+  <g fill="none" stroke="#c9f24b" stroke-opacity="0.55" stroke-width="2">
+    <path d="M28 28 h34 M28 28 v34" />
+    <path d="M1172 28 h-34 M1172 28 v34" />
+    <path d="M28 722 h34 M28 722 v-34" />
+    <path d="M1172 722 h-34 M1172 722 v-34" />
+  </g>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+  <ellipse cx="560" cy="370" rx="440" ry="300" fill="url(#glow)"/>
+  <!-- dashboard -->
+  <g transform="translate(150 140)">
+    <rect width="700" height="450" fill="#080d09" stroke="#34402a" stroke-width="2"/>
+    <rect width="700" height="48" fill="#121a11"/>
+    <rect x="22" y="18" width="94" height="10" fill="#c9f24b" opacity="0.8"/>
+    <g fill="#2b3626"><circle cx="640" cy="24" r="6"/><circle cx="662" cy="24" r="6"/></g>
+    <!-- stat blocks -->
+    <g>
+      <rect x="24" y="76" width="202" height="88" fill="#121a11" stroke="#2c3824"/>
+      <rect x="42" y="96" width="66" height="7" fill="#8a9a6d" opacity="0.6"/>
+      <rect x="42" y="116" width="118" height="20" fill="#c9f24b" opacity="0.85"/>
+      <rect x="248" y="76" width="202" height="88" fill="#121a11" stroke="#2c3824"/>
+      <rect x="266" y="96" width="66" height="7" fill="#8a9a6d" opacity="0.6"/>
+      <rect x="266" y="116" width="92" height="20" fill="#eba94b" opacity="0.85"/>
+      <rect x="472" y="76" width="202" height="88" fill="#121a11" stroke="#2c3824"/>
+      <rect x="490" y="96" width="66" height="7" fill="#8a9a6d" opacity="0.6"/>
+      <rect x="490" y="116" width="140" height="20" fill="#a9b78d" opacity="0.7"/>
+    </g>
+    <!-- chart -->
+    <g transform="translate(24 204)">
+      <path d="M0 190h540" stroke="#2c3824"/>
+      <g fill="#c9f24b" opacity="0.8">
+        <rect x="34" y="118" width="42" height="72"/><rect x="94" y="84" width="42" height="106"/><rect x="154" y="140" width="42" height="50"/><rect x="214" y="56" width="42" height="134"/><rect x="274" y="100" width="42" height="90"/><rect x="334" y="32" width="42" height="158"/><rect x="394" y="120" width="42" height="70"/><rect x="454" y="72" width="42" height="118"/>
+      </g>
+      <path d="M34 60 94 40 154 70 214 20 274 52 334 12 394 64 454 30" fill="none" stroke="#eba94b" stroke-width="3"/>
+      <g fill="#eba94b"><circle cx="34" cy="60" r="4"/><circle cx="214" cy="20" r="4"/><circle cx="334" cy="12" r="4"/><circle cx="454" cy="30" r="4"/></g>
+      <g stroke="#2c3824" stroke-dasharray="3 7"><path d="M0 60h540M0 120h540M0 150h540"/></g>
+    </g>
+    <g fill="#5d6c48" font-family="monospace" font-size="11" letter-spacing="2">
+      <text x="24" y="428">MONTHLY BUDGET // TRACKED</text>
+    </g>
+  </g>
+  <!-- coins / db motif -->
+  <g transform="translate(960 470)" fill="none" stroke="#c9f24b" stroke-opacity="0.65">
+    <ellipse cx="0" cy="-70" rx="92" ry="30"/>
+    <path d="M-92-70v48c0 17 41 30 92 30s92-13 92-30v-48"/>
+    <path d="M-92-22v48c0 17 41 30 92 30s92-13 92-30v-48" stroke-opacity="0.5"/>
+    <path d="M-92-70v48c0 17 41 30 92 30s92-13 92-30" stroke-opacity="0.3"/>
+    <ellipse cx="0" cy="-70" rx="92" ry="30" fill="#c9f24b" fill-opacity="0.05"/>
+  </g>
+  <g font-family="monospace" font-size="15" letter-spacing="4" fill="#c9f24b" opacity="0.8">
+    <text x="56" y="62">DATA // 04</text>
+    <text x="1144" y="700" text-anchor="end">FINANCE SYSTEM</text>
+  </g>
+  <rect x="56" y="660" width="174" height="3" fill="#c9f24b"/>
+</svg>
